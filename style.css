@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Monoton&family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    color: rgb(15, 15, 15);
+    background-color: rgb(93, 219, 198);
+
+}
+.logo{
+ font-family: "Monoton", sans-serif;
+ color: rgb(166, 86, 197);
+ 
+}
+
+.icons{
+
+     display: flex;
+     gap: 50px;
+}
+
+ul{
+    display: flex;
+gap: 50px;
+font-family: "Permanent Marker";
+color: black;
+
+
+}
+ul li{
+    list-style: none;
+    color: rgb(228, 14, 14);
+}
+
+ul li a{
+    text-decoration: none;
+
+}
+
+main{
+border: 3px solid black;
+height: 400px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 10px;
+background: url( "https://media.istockphoto.com/id/2206253335/vector/a-delicate-and-artistic-one-line-drawing-of-a-blooming-lily-flower-with-leaves-created-in-a.webp?b=1&s=612x612&w=0&k=20&c=VgUI4nrMu_pR29TvSvc-emEL-WOVTOXVkbNNI0npH4Q=");
+
+}
+
+.banner{
+    font-family: "Permanent Marker";
+text-align: center;
+color: purple;
+font-size: 60px;
+
+
+
+}
+
+p{
+font-family: "Red Hat Display", sans-serif;
+
+}
+
+.page1{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+font-size: 60px;
+height: 600px;
+color: rgb(3, 124, 84);
+}
+.pc1{
+    border: solid black;
+  font-family: "Permanent Marker";
+    height: 50px;
+display: flex;
+flex-direction: column ;
+color: rgb(197, 195, 195);
+font-size: 10px;
+
+}
+
+.photos{
+height: 700px;
+background-color: rgb(211, 210, 210);
+border: 3px solid black;
+
+}
+.photos2{
+
+margin-left:60px;
+width: 400px;
+height: 500px;
+}
+.photos1{
+    margin-left:60px;
+    width:400px;
+    height: 500px;
+    
+}
+.photos3{
+    margin-left:60px;
+    width: 400px;
+    height: 500px;
+}
+.photos4{
+    margin-right:100px;
+    width: 400px;
+    height:500px;
+}
